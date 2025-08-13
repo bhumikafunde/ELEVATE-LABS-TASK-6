@@ -1,0 +1,51 @@
+"order_item_id","order_id","product_id","product_name","category","order_date","quantity","amount"
+48,147,16,"Air Conditioner","Electronics","2023-04-10",2,2000
+6,105,7,"Air Conditioner","Electronics","2022-12-25",3,9000
+27,126,12,"Air Conditioner","Electronics","2023-07-01",1,5000
+32,131,13,"Bluetooth Speaker","Electronics","2022-11-14",1,2000
+11,110,12,"Bluetooth Speaker","Electronics","2023-02-27",2,10000
+35,134,14,"DSLR Camera","Electronics","2023-03-17",1,20000
+14,113,3,"DSLR Camera","Electronics","2022-09-08",1,30000
+18,117,16,"Electric Iron","Home Appliances","2023-05-25",3,6000
+39,138,15,"Electric Iron","Home Appliances","2022-08-25",1,5000
+16,115,14,"Electric Kettle","Kitchen","2022-08-25",1,55000
+37,136,14,"Electric Kettle","Kitchen","2022-09-08",1,12000
+12,111,2,"Fitness Tracker","Wearable Tech","2023-03-17",1,15000
+33,132,14,"Fitness Tracker","Wearable Tech","2023-07-12",1,13000
+15,114,13,"Gaming Console","Electronics","2023-04-10",2,24000
+36,135,14,"Gaming Console","Electronics","2023-06-05",1,19000
+10,109,9,"Gas Stove","Kitchen","2023-07-12",1,8000
+31,130,13,"Gas Stove","Kitchen","2023-01-30",1,15000
+40,139,15,"Induction Cooktop","Kitchen","2023-07-01",1,50000
+19,118,17,"Induction Cooktop","Kitchen","2023-01-20",1,7000
+43,142,15,"Laptop","Electronics","2022-10-15",2,10000
+1,101,1,"Laptop","Electronics","2023-01-05",0,45000
+22,121,20,"Laptop","Electronics","2023-03-17",10,2500
+20,119,19,"LED Bulbs","Home Appliances","2022-10-15",2,7000
+41,140,15,"LED Bulbs","Home Appliances","2023-05-25",1,18000
+26,125,9,"Microwave Oven","Kitchen","2022-08-25",1,8000
+5,104,4,"Microwave Oven","Kitchen","2023-04-01",1,25000
+47,146,16,"Microwave Oven","Kitchen","2022-09-08",2,30000
+7,106,5,"Mixer Grinder","Kitchen","2023-06-18",1,10000
+28,127,4,"Mixer Grinder","Kitchen","2023-05-25",1,25000
+49,148,16,"Mixer Grinder","Kitchen","2022-08-25",2,19000
+21,120,18,"product_name","category","2023-02-27",1,1500
+42,141,15,"product_name","category","2023-01-20",0,12000
+3,102,3,"Refrigerator","Home Appliances","2023-05-10",1,30000
+24,123,6,"Refrigerator","Home Appliances","2022-09-08",1,35000
+45,144,16,"Refrigerator","Home Appliances","2023-03-17",2,10000
+44,143,15,"Smartphone","Electronics","2023-02-27",2,8000
+23,122,8,"Smartphone","Electronics","2023-06-05",1,40000
+2,101,11,"Smartphone","Electronics","2023-03-15",2,6000
+13,112,10,"Smartwatch","Wearable Tech","2023-06-05",0,5000
+34,133,14,"Smartwatch","Wearable Tech","2023-02-27",1,3000
+29,128,14,"Television","Electronics","2023-01-20",1,55000
+8,107,8,"Television","Electronics","2023-01-30",1,40000
+50,149,12,"Television","Electronics","2023-07-01",0,20000
+17,116,15,"Vacuum Cleaner","Home Appliances","2023-07-01",1,35000
+38,137,14,"Vacuum Cleaner","Home Appliances","2023-04-10",1,7000
+46,145,16,"Washing Machine","Home Appliances","2023-06-05",2,18000
+25,124,5,"Washing Machine","Home Appliances","2023-04-10",2,20000
+4,103,2,"Washing Machine","Home Appliances","2023-02-22",1,15000
+9,108,6,"Water Purifier","Home Appliances","2022-11-14",1,35000
+30,129,17,"Water Purifier","Home Appliances","2022-10-15",2,14000

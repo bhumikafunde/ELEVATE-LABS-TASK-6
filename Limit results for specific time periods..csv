@@ -1,0 +1,15 @@
+"order_item_id","order_id","product_id","product_name","category","order_date","quantity","amount"
+2,101,11,"Smartphone","Electronics","2023-03-15",2,6000
+3,102,3,"Refrigerator","Home Appliances","2023-05-10",1,30000
+5,104,4,"Microwave Oven","Kitchen","2023-04-01",1,25000
+12,111,2,"Fitness Tracker","Wearable Tech","2023-03-17",1,15000
+15,114,13,"Gaming Console","Electronics","2023-04-10",2,24000
+18,117,16,"Electric Iron","Home Appliances","2023-05-25",3,6000
+22,121,20,"Laptop","Electronics","2023-03-17",10,2500
+25,124,5,"Washing Machine","Home Appliances","2023-04-10",2,20000
+28,127,4,"Mixer Grinder","Kitchen","2023-05-25",1,25000
+35,134,14,"DSLR Camera","Electronics","2023-03-17",1,20000
+38,137,14,"Vacuum Cleaner","Home Appliances","2023-04-10",1,7000
+41,140,15,"LED Bulbs","Home Appliances","2023-05-25",1,18000
+45,144,16,"Refrigerator","Home Appliances","2023-03-17",2,10000
+48,147,16,"Air Conditioner","Electronics","2023-04-10",2,2000
